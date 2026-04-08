@@ -1,0 +1,238 @@
+{
+    "control":[
+        { "VTOY_DEFAULT_MENU_MODE": "1" },
+        { "VTOY_MENU_TIMEOUT": "5" },
+        { "VTOY_MENU_LANGUAGE": "pt_BR" },
+        { "VTOY_DEFAULT_SEARCH_ROOT": "/ISO" },
+        { "VTOY_DEFAULT_IMAGE": "/ISO/Linux/debian-13.0.0-amd64-netinst.iso" }
+    ],
+    "theme":{
+        "file": "/ventoy/theme/pabloverse/theme.txt",
+        "gfxmode": "1920x1080"
+    },
+    "menu_alias":[
+        {
+            "image": "/ISO/Windows/Windows64.iso",
+            "alias": "🪟 Windows 10 64-bit"
+        },
+        {
+            "image": "/ISO/Windows/Windows10-32.iso",
+            "alias": "🪟 Windows 10 32-bit"
+        },
+        {
+            "image": "/ISO/Windows/Windows11.iso",
+            "alias": "🪟 Windows 11 64-bit"
+        },
+        {
+            "image": "/ISO/Linux/debian-13.0.0-amd64-netinst.iso",
+            "alias": "🐧 Debian 13"
+        },
+        {
+            "image": "/ISO/Linux/kali-linux-2025.2.iso",
+            "alias": "💀 Kali Linux 2025.2"
+        },
+        {
+            "image": "/ISO/Tools/Recover/Memtest86.Pro.iso",
+            "alias": "🔧 Memtest86+"
+        },
+        {
+            "image": "/ISO/Tools/Recover/WinPE11 Strelec.iso",
+            "alias": "🛠️ Windows PE 11 Strelec"
+        },
+        {
+            "image": "/ISO/Tools/Recover/Hiran's Boot.iso",
+            "alias": "🔧 Hiran's Boot CD"
+        },
+        {
+            "image": "/ISO/Tools/Recover/systemrescue.iso",
+            "alias": "🛠️ System Rescue"
+        },
+        {
+            "image": "/ISO/Tools/Recover/clonezilla.iso",
+            "alias": "💾 Clonezilla"
+        },
+        {
+            "image": "/ISO/Tools/Recover/Rescuezilla.iso",
+            "alias": "🛟 Rescuezilla"
+        },
+        {
+            "image": "/ISO/Tools/Malwarebytes/Malwarebytes.wim",
+            "alias": "🛡️ Malwarebytes"
+        },
+        {
+            "image": "/ISO/Tools/Boot_Repair/Boot_Repair_Disk.iso",
+            "alias": "🔧 Boot Repair Disk"
+        },
+        {
+            "image": "/ISO/Tools/Password_Remover/Lockpick.wim",
+            "alias": "🔓 Lockpick"
+        },
+        {
+            "dir": "/ISO/Tools/Recover",
+            "alias": "🛠️ Ferramentas de Recuperação"
+        },
+        {
+            "dir": "/ISO/Tools/Malwarebytes",
+            "alias": "🛡️ Antimalware"
+        },
+        {
+            "dir": "/ISO/Tools/Boot_Repair",
+            "alias": "🔧 Reparo de Boot"
+        },
+        {
+            "dir": "/ISO/Tools/Password_Remover",
+            "alias": "🔓 Remoção de Senhas"
+        },
+        {
+            "image": "/ISO/Other/FreeBSD-14.3.iso",
+            "alias": "🆓 FreeBSD 14.3"
+        },
+        {
+            "dir": "/ISO/Windows",
+            "alias": "🪟 Sistemas Windows"
+        },
+        {
+            "dir": "/ISO/Linux",
+            "alias": "🐧 Distribuições Linux"
+        },
+        {
+            "dir": "/ISO/Tools",
+            "alias": "🛠️ Ferramentas de Diagnóstico"
+        },
+        {
+            "dir": "/ISO/Other",
+            "alias": "🆓 Outros Sistemas"
+        }
+    ],
+    "menu_tip":{
+        "color": "#e6d38a",
+        "tips":[
+            {
+                "image": "/ISO/Windows/Windows64.iso",
+                "tip": "🪟 Windows 10 64-bit - Sistema operacional completo para instalação em computadores 64-bit"
+            },
+            {
+                "image": "/ISO/Windows/Windows10-32.iso",
+                "tip": "🪟 Windows 10 32-bit - Sistema operacional para computadores mais antigos ou 32-bit"
+            },
+            {
+                "image": "/ISO/Windows/Windows11.iso",
+                "tip": "🪟 Windows 11 64-bit - Sistema operacional mais recente da Microsoft com interface moderna"
+            },
+            {
+                "image": "/ISO/Linux/debian-13.0.0-amd64-netinst.iso",
+                "tip": "🐧 Debian 13 - Distribuição Linux estável e confiável, ideal para servidores e desktop"
+            },
+            {
+                "image": "/ISO/Linux/kali-linux-2025.2.iso",
+                "tip": "💀 Kali Linux 2025.2 - Distribuição Linux especializada em segurança e testes de penetração"
+            },
+            {
+                "image": "/ISO/Tools/Recover/Memtest86.Pro.iso",
+                "tip": "🔧 Memtest86+ - Ferramenta de diagnóstico de memória RAM para detectar problemas"
+            },
+            {
+                "image": "/ISO/Tools/Recover/WinPE11 Strelec.iso",
+                "tip": "🛠️ Windows PE 11 Strelec - Ambiente de recuperação com ferramentas avançadas de diagnóstico"
+            },
+            {
+                "image": "/ISO/Tools/Recover/Hiran's Boot.iso",
+                "tip": "🔧 Hiran's Boot CD - Ferramenta de diagnóstico e recuperação de sistema com múltiplas utilidades"
+            },
+            {
+                "image": "/ISO/Tools/Recover/systemrescue.iso",
+                "tip": "🛠️ System Rescue - Distribuição Linux para recuperação e reparo de sistemas"
+            },
+            {
+                "image": "/ISO/Tools/Recover/clonezilla.iso",
+                "tip": "💾 Clonezilla - Ferramenta de clonagem e backup de discos e partições"
+            },
+            {
+                "image": "/ISO/Tools/Recover/Rescuezilla.iso",
+                "tip": "🛟 Rescuezilla - Alternativa ao Clonezilla com interface gráfica mais amigável"
+            },
+            {
+                "image": "/ISO/Tools/Malwarebytes/Malwarebytes.wim",
+                "tip": "🛡️ Malwarebytes - Ferramenta de remoção de malware e proteção em tempo real"
+            },
+            {
+                "image": "/ISO/Tools/Boot_Repair/Boot_Repair_Disk.iso",
+                "tip": "🔧 Boot Repair Disk - Ferramenta para reparar problemas de inicialização do sistema"
+            },
+            {
+                "image": "/ISO/Tools/Password_Remover/Lockpick.wim",
+                "tip": "🔓 Lockpick - Ferramenta para remoção e recuperação de senhas do Windows"
+            },
+            {
+                "dir": "/ISO/Tools/Recover",
+                "tip": "🛠️ Ferramentas de Recuperação - Utilitários para recuperação e diagnóstico de sistemas"
+            },
+            {
+                "dir": "/ISO/Tools/Malwarebytes",
+                "tip": "🛡️ Antimalware - Ferramentas de proteção e remoção de malware"
+            },
+            {
+                "dir": "/ISO/Tools/Boot_Repair",
+                "tip": "🔧 Reparo de Boot - Utilitários para corrigir problemas de inicialização"
+            },
+            {
+                "dir": "/ISO/Tools/Password_Remover",
+                "tip": "🔓 Remoção de Senhas - Ferramentas para recuperação de acesso ao sistema"
+            },
+            {
+                "image": "/ISO/Other/FreeBSD-14.3.iso",
+                "tip": "🆓 FreeBSD 14.3 - Sistema operacional Unix-like de código aberto, conhecido por sua estabilidade e segurança"
+            },
+            {
+                "dir": "/ISO/Windows",
+                "tip": "🪟 Sistemas Windows - Windows 10 e 11 em diferentes arquiteturas (32-bit e 64-bit)"
+            },
+            {
+                "dir": "/ISO/Linux",
+                "tip": "🐧 Distribuições Linux - Sistemas operacionais Linux para diferentes necessidades"
+            },
+            {
+                "dir": "/ISO/Tools",
+                "tip": "🛠️ Ferramentas de Diagnóstico - Utilitários para teste de hardware e recuperação de sistema"
+            },
+            {
+                "dir": "/ISO/Other",
+                "tip": "🆓 Outros Sistemas - Sistemas operacionais alternativos como FreeBSD, OpenBSD e outros"
+            }
+        ]
+    },
+    "menu_class":[
+        {
+            "dir": "/ISO/Windows",
+            "class": "windows"
+        },
+        {
+            "dir": "/ISO/Linux",
+            "class": "linux"
+        },
+        {
+            "dir": "/ISO/Tools",
+            "class": "skull"
+        },
+        {
+            "dir": "/ISO/Tools/Recover",
+            "class": "skull"
+        },
+        {
+            "dir": "/ISO/Tools/Malwarebytes",
+            "class": "skull"
+        },
+        {
+            "dir": "/ISO/Tools/Boot_Repair",
+            "class": "skull"
+        },
+        {
+            "dir": "/ISO/Tools/Password_Remover",
+            "class": "skull"
+        },
+        {
+            "dir": "/ISO/Other",
+            "class": "att"
+        }
+    ]
+}
